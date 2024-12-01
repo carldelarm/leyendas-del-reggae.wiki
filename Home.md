@@ -1,3 +1,7 @@
 ## Welcome to the leyendas-del-reggae wiki!
 
-Hola Mundo
+Aquí podrá ver encontrar información músicos reconocidos del reggae clásico
+
+## Instalación del proyecto
+
+ para mirar el proceso de instalación
